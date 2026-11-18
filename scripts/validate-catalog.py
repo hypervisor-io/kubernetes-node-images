@@ -47,12 +47,12 @@ for v in doc.get('versions', []):
         if not str(i.get('url', '')).startswith('https://') or not i['url'].endswith('.qcow2'): bad(f'{n} {role}: url')
         if offline: continue
         try:
-            r = urllib.request.urlopen(urllib.request.Request(i['url'], method='HEAD'), timeout=30)
+            r = urllib.request.urlopen(urllib.request.Request(i['url'], method='HEAD', headers={'User-Agent': 'curl/8'}), timeout=30)
             if int(r.headers.get('Content-Length', -1)) != i['size']: bad(f'{n} {role}: size differs from Content-Length')
         except Exception as e: bad(f'{n} {role}: HEAD failed: {e}'); continue
         if full:
             h = hashlib.sha256()
-            with urllib.request.urlopen(i['url'], timeout=60) as s:
+            with urllib.request.urlopen(urllib.request.Request(i['url'], headers={'User-Agent': 'curl/8'}), timeout=60) as s:
                 while (b := s.read(1 << 20)): h.update(b)
             if h.hexdigest() != i['sha256']: bad(f'{n} {role}: sha256 differs from the file')
 print('FAIL' if errors else 'OK', *errors, sep='\n' if errors else ' ')
