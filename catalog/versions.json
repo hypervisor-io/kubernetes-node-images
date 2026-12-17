@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "purpose": "hks-kubernetes-version-catalogue",
-  "revision": 1,
-  "generated_at": "2026-11-19T00:00:00Z",
+  "revision": 2,
+  "generated_at": "2026-12-17T00:00:00Z",
   "versions": [
     {
       "semantic_version": "1.36.1",
@@ -27,24 +27,24 @@
         "control_plane": {
           "name": "Kubernetes 1.36.1 Control Plane",
           "url": "https://packages.virtconsole.com/cloud-images/hks-combined-1.36.1.qcow2",
-          "sha256": "79cc6ea6bbf2ac5e383e31867b254f28f8fdb3238b6433be50cfd9eaafc09f69",
+          "sha256": "cde630403c2e093fe721058b338878137b26ae93a2237511080968cec68a7c4f",
           "sha256_source": "self-computed",
           "size": 3774611456,
           "distro": "debian",
           "distro_version": "12",
           "variant": "bookworm",
-          "built": "2026-06-25"
+          "built": "2026-12-17"
         },
         "worker": {
           "name": "Kubernetes 1.36.1 Worker",
           "url": "https://packages.virtconsole.com/cloud-images/hks-combined-1.36.1.qcow2",
-          "sha256": "79cc6ea6bbf2ac5e383e31867b254f28f8fdb3238b6433be50cfd9eaafc09f69",
+          "sha256": "cde630403c2e093fe721058b338878137b26ae93a2237511080968cec68a7c4f",
           "sha256_source": "self-computed",
           "size": 3774611456,
           "distro": "debian",
           "distro_version": "12",
           "variant": "bookworm",
-          "built": "2026-06-25"
+          "built": "2026-12-17"
         }
       }
     },
@@ -71,24 +71,24 @@
         "control_plane": {
           "name": "Kubernetes 1.35.0 Control Plane",
           "url": "https://packages.virtconsole.com/cloud-images/hks-combined-1.35.0.qcow2",
-          "sha256": "b44e02c8a0ec8fbdadedf8b7670421143f5a36faf19d34a6255b83d2f44d33da",
+          "sha256": "0c9a0ba450998649d1e768d18680ef45419131e3f74b72cc7b0077a887a14395",
           "sha256_source": "self-computed",
           "size": 3803906048,
           "distro": "debian",
           "distro_version": "12",
           "variant": "bookworm",
-          "built": "2026-06-25"
+          "built": "2026-12-17"
         },
         "worker": {
           "name": "Kubernetes 1.35.0 Worker",
           "url": "https://packages.virtconsole.com/cloud-images/hks-combined-1.35.0.qcow2",
-          "sha256": "b44e02c8a0ec8fbdadedf8b7670421143f5a36faf19d34a6255b83d2f44d33da",
+          "sha256": "0c9a0ba450998649d1e768d18680ef45419131e3f74b72cc7b0077a887a14395",
           "sha256_source": "self-computed",
           "size": 3803906048,
           "distro": "debian",
           "distro_version": "12",
           "variant": "bookworm",
-          "built": "2026-06-25"
+          "built": "2026-12-17"
         }
       }
     },
@@ -113,24 +113,24 @@
         "control_plane": {
           "name": "Kubernetes 1.34.2 Control Plane",
           "url": "https://packages.virtconsole.com/cloud-images/hks-combined-1.34.2.qcow2",
-          "sha256": "27949c9e25955dfa4cd5f6f5f49dbdde934b9968784b9a35cdfff7d6d0e05128",
+          "sha256": "c1c2c6fc3ce08c04cf3ef9ad8cd16fe09c668182d5ae2d05b4bac54be888c74e",
           "sha256_source": "self-computed",
           "size": 3803774976,
           "distro": "debian",
           "distro_version": "12",
           "variant": "bookworm",
-          "built": "2026-06-25"
+          "built": "2026-12-17"
         },
         "worker": {
           "name": "Kubernetes 1.34.2 Worker",
           "url": "https://packages.virtconsole.com/cloud-images/hks-combined-1.34.2.qcow2",
-          "sha256": "27949c9e25955dfa4cd5f6f5f49dbdde934b9968784b9a35cdfff7d6d0e05128",
+          "sha256": "c1c2c6fc3ce08c04cf3ef9ad8cd16fe09c668182d5ae2d05b4bac54be888c74e",
           "sha256_source": "self-computed",
           "size": 3803774976,
           "distro": "debian",
           "distro_version": "12",
           "variant": "bookworm",
-          "built": "2026-06-25"
+          "built": "2026-12-17"
         }
       }
     }
